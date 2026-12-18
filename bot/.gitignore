@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+data/
+tmp_downloads/
+*.db
+*.db-shm
+*.db-wal
+*.log
+.DS_Store

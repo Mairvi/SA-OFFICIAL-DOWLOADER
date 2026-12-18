@@ -1,0 +1,15 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+!bot/.env.example
+bot/.venv/
+bot/__pycache__/
+**/__pycache__/
+*.py[cod]
+bot/data/
+bot/tmp_downloads/

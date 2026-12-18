@@ -1,0 +1,6 @@
+{
+  "name": "SAHIL OFFICIAL DOWNLOADER",
+  "description": "Production-ready Python Telegram video downloader bot codebase, interactive interface preview, and VPS deployment workspace for TikTok and YouTube.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
